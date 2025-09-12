@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"auth-mysupps","appId":"1:968998235544:android:648e34cdb15d46a57ccfed","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"auth-mysupps","configurations":{"android":"1:968998235544:android:648e34cdb15d46a57ccfed","ios":"1:968998235544:ios:987b1c8d8591c0e27ccfed"}}}}}}
